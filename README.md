@@ -6,9 +6,9 @@
 Consulta el saldo, los datos, los minutos y los mensajes de tus líneas Cubacel desde Android. Compatible con SIM personales y corporativas.
 
 **Creador:** [deborahfam](https://github.com/deborahfam)  
-**Última versión estable:** 0.6.38
+**Última versión estable:** 0.6.39
 
-[**Descargar SIMple para Android**](https://github.com/deborahfam/app-releases/releases/download/simple-stable/SIMple-47.apk)
+[**Descargar SIMple para Android**](https://github.com/deborahfam/app-releases/releases/download/simple-stable/SIMple-48.apk)
 
 SIMple es un proyecto independiente, sin afiliación con ETECSA, Cubacel, Transfermóvil ni los bancos. Utiliza solicitudes USSD y lectura opcional de SMS; la compatibilidad depende del dispositivo y del servicio.
 
