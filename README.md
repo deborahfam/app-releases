@@ -1,20 +1,20 @@
 # Aplicaciones de deborahfam
 
 <!-- app:simple:start -->
-## SIMple
+## Saldito
 
 Consulta el saldo, los datos, los minutos y los mensajes de tus líneas Cubacel desde Android. Compatible con SIM personales y corporativas.
 
 **Creador:** [deborahfam](https://github.com/deborahfam)  
 **Última versión estable:** 0.6.48
 
-[**Descargar SIMple para Android**](https://github.com/deborahfam/app-releases/releases/download/simple-stable/SIMple-57.apk)
+[**Descargar Saldito para Android**](https://github.com/deborahfam/app-releases/releases/download/simple-stable/SIMple-57.apk)
 
-SIMple es un proyecto independiente, sin afiliación con ETECSA, Cubacel, Transfermóvil ni los bancos. Utiliza solicitudes USSD y lectura opcional de SMS; la compatibilidad depende del dispositivo y del servicio.
+Saldito es un proyecto independiente, sin afiliación con ETECSA, Cubacel, Transfermóvil ni los bancos. Utiliza solicitudes USSD y lectura opcional de SMS; la compatibilidad depende del dispositivo y del servicio.
 
-[Política de privacidad](https://deborahfam.github.io/app-releases/simple/privacy.html) · [Soporte público de SIMple](https://github.com/deborahfam/app-releases/issues)
+[Política de privacidad](https://deborahfam.github.io/app-releases/simple/privacy.html) · [Soporte público de Saldito](https://github.com/deborahfam/app-releases/issues)
 
-Para consultas generales, identifica la app como SIMple. No publiques PIN, números completos, información de cuentas ni capturas con datos privados.
+Para consultas generales, identifica la app como Saldito. No publiques PIN, números completos, información de cuentas ni capturas con datos privados.
 <!-- app:simple:end -->
 
 <!-- app:keepr:start -->
