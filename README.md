@@ -12,7 +12,7 @@ Consulta el saldo, los datos, los minutos y los mensajes de tus líneas Cubacel 
 
 Saldito es un proyecto independiente, sin afiliación con ETECSA, Cubacel, Transfermóvil ni los bancos. Utiliza solicitudes USSD y lectura opcional de SMS; la compatibilidad depende del dispositivo y del servicio.
 
-[Política de privacidad](https://deborahfam.github.io/app-releases/saldito/privacy.html) · [Soporte público de Saldito](https://github.com/deborahfam/app-releases/issues)
+[Versiones anteriores](https://github.com/deborahfam/app-releases/releases?q=saldito-v) · [Política de privacidad](https://deborahfam.github.io/app-releases/saldito/privacy.html) · [Soporte público de Saldito](https://github.com/deborahfam/app-releases/issues)
 
 Para consultas generales, identifica la app como Saldito. No publiques PIN, números completos, información de cuentas ni capturas con datos privados.
 <!-- app:saldito:end -->
